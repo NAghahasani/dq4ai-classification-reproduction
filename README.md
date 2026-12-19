@@ -18,7 +18,8 @@ This repository is a reproduction study inspired by and built upon the official 
 - **PyTorch MLP-5**, **PyTorch MLP-10**, and **PyTorch SVM** suffer from majority-class collapse on this small tabular dataset even at low pollution levels.
 - Overall dimension sensitivity aligns with Table 3 of the original DQ4AI paper.
 
-![Baseline Degradation](figures/cmc_baseline_degradation.png)
+![Baseline Weighted F1](figures/cmc_baseline_f1.png)
+![Baseline Accuracy](figures/cmc_baseline_accuracy.png)
 
 ## Repository Structure
 ```text
